@@ -1,0 +1,6 @@
+{
+  "name": "Wi-Fi Signal & Device Monitor",
+  "description": "Real-time Wi-Fi signal strength tracker and connected network device IP scanner.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
